@@ -1,0 +1,61 @@
+2026-05-20 23:36:43,935 [INFO] Dados carregados: 0 clientes, 0 atendentes, 0 atendimentos.
+2026-05-20 23:36:43,937 [INFO] Cliente cadastrado: Cliente(1, Bob, [NORM], ativo)
+2026-05-20 23:36:43,938 [INFO] Cliente cadastrado: Cliente(2, Carol, [NORM], ativo)
+2026-05-20 23:36:43,938 [INFO] Cliente cadastrado: Cliente(3, Dave, [NORM], ativo)
+2026-05-20 23:36:43,939 [INFO] Dados carregados: 0 clientes, 0 atendentes, 0 atendimentos.
+2026-05-20 23:36:43,940 [INFO] Cliente cadastrado: Cliente(1, Alice, [NORM], ativo)
+2026-05-20 23:36:43,941 [INFO] Dados carregados: 0 clientes, 0 atendentes, 0 atendimentos.
+2026-05-20 23:36:43,942 [INFO] Atendente cadastrado: Atendente(1, Atendente4, livre)
+2026-05-20 23:36:43,942 [INFO] Dados carregados: 0 clientes, 0 atendentes, 0 atendimentos.
+2026-05-20 23:36:43,943 [INFO] Cliente cadastrado: Cliente(1, Eve, [NORM], ativo)
+2026-05-20 23:36:43,943 [INFO] Atendente cadastrado: Atendente(1, Atendente1, livre)
+2026-05-20 23:36:43,943 [INFO] Cliente 1 enfileirado (prioridade=1).
+2026-05-20 23:36:43,944 [INFO] Atendimento iniciado: Atendimento(1, cliente=1, atendente=1, em andamento)
+2026-05-20 23:36:43,944 [INFO] Atendimento finalizado: Atendimento(1, cliente=1, atendente=1, finalizado)
+2026-05-20 23:36:43,946 [INFO] Dados carregados: 0 clientes, 0 atendentes, 0 atendimentos.
+2026-05-20 23:36:43,946 [INFO] Dados carregados: 0 clientes, 0 atendentes, 0 atendimentos.
+2026-05-20 23:36:43,947 [INFO] Cliente cadastrado: Cliente(1, Normal, [NORM], ativo)
+2026-05-20 23:36:43,947 [INFO] Cliente cadastrado: Cliente(2, Prio, [PRIO], ativo)
+2026-05-20 23:36:43,948 [INFO] Atendente cadastrado: Atendente(1, Atendente3, livre)
+2026-05-20 23:36:43,948 [INFO] Cliente 1 enfileirado (prioridade=1).
+2026-05-20 23:36:43,948 [INFO] Cliente 2 enfileirado (prioridade=0).
+2026-05-20 23:36:43,948 [INFO] Atendimento iniciado: Atendimento(1, cliente=2, atendente=1, em andamento)
+2026-05-20 23:36:43,949 [INFO] Dados carregados: 0 clientes, 0 atendentes, 0 atendimentos.
+2026-05-20 23:36:43,950 [INFO] Cliente cadastrado: Cliente(1, Inativo, [NORM], ativo)
+2026-05-20 23:36:43,950 [INFO] Cliente 1 desativado.
+2026-05-20 23:36:43,950 [INFO] Clientes inativos removidos: [1]
+2026-05-20 23:36:43,951 [INFO] Dados carregados: 0 clientes, 0 atendentes, 0 atendimentos.
+2026-05-20 23:36:43,952 [INFO] Atendente cadastrado: Atendente(1, At5, livre)
+2026-05-20 23:36:43,952 [INFO] Cliente cadastrado: Cliente(1, C0, [NORM], ativo)
+2026-05-20 23:36:43,952 [INFO] Cliente 1 enfileirado (prioridade=1).
+2026-05-20 23:36:43,952 [INFO] Atendimento iniciado: Atendimento(1, cliente=1, atendente=1, em andamento)
+2026-05-20 23:36:43,953 [INFO] Atendimento finalizado: Atendimento(1, cliente=1, atendente=1, finalizado)
+2026-05-20 23:36:43,953 [INFO] Cliente cadastrado: Cliente(2, C1, [NORM], ativo)
+2026-05-20 23:36:43,953 [INFO] Cliente 2 enfileirado (prioridade=1).
+2026-05-20 23:36:43,954 [INFO] Atendimento iniciado: Atendimento(2, cliente=2, atendente=1, em andamento)
+2026-05-20 23:36:43,954 [INFO] Atendimento finalizado: Atendimento(2, cliente=2, atendente=1, finalizado)
+2026-05-20 23:36:43,954 [INFO] Cliente 2 enfileirado (prioridade=1).
+2026-05-20 23:36:43,955 [INFO] Atendimento iniciado: Atendimento(3, cliente=2, atendente=1, em andamento)
+2026-05-20 23:36:43,955 [INFO] Atendimento finalizado: Atendimento(3, cliente=2, atendente=1, finalizado)
+2026-05-20 23:36:43,956 [INFO] Cliente cadastrado: Cliente(3, C2, [NORM], ativo)
+2026-05-20 23:36:43,956 [INFO] Cliente 3 enfileirado (prioridade=1).
+2026-05-20 23:36:43,956 [INFO] Atendimento iniciado: Atendimento(4, cliente=3, atendente=1, em andamento)
+2026-05-20 23:36:43,956 [INFO] Atendimento finalizado: Atendimento(4, cliente=3, atendente=1, finalizado)
+2026-05-20 23:36:43,957 [INFO] Cliente 3 enfileirado (prioridade=1).
+2026-05-20 23:36:43,957 [INFO] Atendimento iniciado: Atendimento(5, cliente=3, atendente=1, em andamento)
+2026-05-20 23:36:43,958 [INFO] Atendimento finalizado: Atendimento(5, cliente=3, atendente=1, finalizado)
+2026-05-20 23:36:43,958 [INFO] Cliente 3 enfileirado (prioridade=1).
+2026-05-20 23:36:43,958 [INFO] Atendimento iniciado: Atendimento(6, cliente=3, atendente=1, em andamento)
+2026-05-20 23:36:43,959 [INFO] Atendimento finalizado: Atendimento(6, cliente=3, atendente=1, finalizado)
+2026-05-20 23:36:43,959 [INFO] Dados carregados: 0 clientes, 0 atendentes, 0 atendimentos.
+2026-05-20 23:36:43,960 [INFO] Cliente cadastrado: Cliente(1, Frank, [NORM], ativo)
+2026-05-20 23:36:43,960 [INFO] Atendente cadastrado: Atendente(1, Atendente2, livre)
+2026-05-20 23:36:43,960 [INFO] Cliente 1 enfileirado (prioridade=1).
+2026-05-20 23:36:43,961 [INFO] Atendimento iniciado: Atendimento(1, cliente=1, atendente=1, em andamento)
+2026-05-20 23:36:43,961 [INFO] Atendimento finalizado: Atendimento(1, cliente=1, atendente=1, finalizado)
+2026-05-20 23:36:43,962 [INFO] Undo aplicado: atendimento 1 reaberto.
+2026-05-20 20:41:24,495 [INFO] Dados carregados: 0 clientes, 0 atendentes, 0 atendimentos.
+2026-05-20 20:41:58,740 [INFO] Cliente cadastrado: Cliente(1, Julinha do golpe, [PRIO], ativo)
+2026-05-20 20:42:28,157 [INFO] Cliente 1 desativado.
+2026-05-20 20:42:30,628 [INFO] Clientes inativos removidos: [1]
+2026-05-20 20:43:12,145 [INFO] Cliente cadastrado: Cliente(2, Julinha do golpe, [PRIO], ativo)
